@@ -1,0 +1,8 @@
+{
+  "name": "Brezzy Fits",
+  "description": "Premium Men's Fashion Brand Ecommerce Store",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
