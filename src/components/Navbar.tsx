@@ -37,8 +37,8 @@ export function Navbar() {
 
             {/* Logo */}
             <div className="flex-shrink-0 flex items-center justify-center lg:justify-start flex-1 lg:flex-none">
-              <Link to="/" className="text-3xl font-black tracking-tighter text-black uppercase" style={{ fontFamily: '"Space Grotesk", sans-serif' }}>
-                BREZZY
+              <Link to="/" className="text-3xl font-medium tracking-wide text-black capitalize" style={{ fontFamily: '"Pacifico", cursive' }}>
+                Brezzy
               </Link>
             </div>
 

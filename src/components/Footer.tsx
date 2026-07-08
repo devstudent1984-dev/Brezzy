@@ -9,8 +9,8 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-16">
           
           <div className="space-y-6">
-            <Link to="/" className="text-3xl font-black tracking-tighter uppercase" style={{ fontFamily: '"Space Grotesk", sans-serif' }}>
-              BREZZY
+            <Link to="/" className="text-3xl font-medium tracking-wide text-white capitalize" style={{ fontFamily: '"Pacifico", cursive' }}>
+              Brezzy
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs">
               Premium men's fashion brand redefining modern luxury and everyday essentials.

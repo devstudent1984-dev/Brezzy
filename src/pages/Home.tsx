@@ -52,8 +52,17 @@ export function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="order-2 lg:order-1 relative">
-              <div className="aspect-[4/5] overflow-hidden rounded-2xl bg-black">
-                <img src="/assets/image_0.jpg" alt="Brezzy Logo Sign" className="w-full h-full object-contain p-8" />
+              <div className="aspect-[4/5] overflow-hidden rounded-2xl bg-[#0a0a0a] flex items-center justify-center p-8 shadow-2xl">
+                <span 
+                  className="text-7xl md:text-8xl lg:text-9xl tracking-wide rotate-[-5deg] select-none" 
+                  style={{ 
+                    fontFamily: '"Pacifico", cursive', 
+                    color: '#f9a8d4', // pink-300
+                    textShadow: '0 4px 24px rgba(249, 168, 212, 0.3)'
+                  }}
+                >
+                  Brezzy
+                </span>
               </div>
               <div className="absolute -bottom-8 -right-8 w-48 h-48 bg-gray-50 rounded-2xl -z-10 hidden lg:block"></div>
             </div>
